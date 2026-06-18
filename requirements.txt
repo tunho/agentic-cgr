@@ -1,0 +1,5 @@
+# 핵심 데모(demo.py)는 외부 라이브러리 없이 Python 표준 라이브러리만으로 동작합니다.
+# (Python 3.9+ 권장)
+#
+# 실제 LLM 백엔드(cgr/anthropic_reasoner.py)를 사용하려면 아래를 추가 설치하세요:
+#   pip install -r requirements-llm.txt
